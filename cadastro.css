@@ -1,0 +1,90 @@
+.cadastro {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--branco);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cadastro form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cadastro input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid var(--borda);
+    border-radius: 5px;
+}
+
+.identidade img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+}
+
+header img {
+    width: 150px;
+    height: auto;
+}
+
+.cadastro button {
+    padding: 12px;
+    background-color: var(--azul);
+    color: var(--branco);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+body.cadastro-page {
+    margin: 0;
+    background-color: #ffffc8;
+    background-image: none;
+    min-height: 100vh;
+}
+
+/* Cabeçalho azul-marinho */
+.cadastro-page .cabecalho {
+    background-color: #12336a;
+    border-bottom: 4px solid #f0df7d;
+}
+
+/* Caixa branca com detalhe amarelo */
+.cadastro-page .cadastro {
+    background-color: #ffffff;
+    border: 2px solid #f0df7d;
+    box-shadow: 0 8px 24px rgba(18, 51, 106, 0.12);
+}
+
+/* Título azul */
+.cadastro-page .cadastro h2 {
+    color: #12336a;
+}
+
+/* Botão azul com turquesa */
+.cadastro-page .cadastro button {
+    background: linear-gradient(90deg, #287de0, #20d5d1);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Detalhe amarelo ao passar o mouse */
+.cadastro-page .cadastro button:hover {
+    background: #12336a;
+    box-shadow: 0 0 0 3px #f0df7d;
+}
+
+.cadastro-page .cabecalho nav a {
+    color: #ffffff;
+}
+
+.cadastro-page .cabecalho nav a:hover {
+    color: #ffffc8;
+}

@@ -1,0 +1,188 @@
+
+/* Cores do Login */
+:root {
+    --azul-marinho: #12336a;
+    --azul: #287de0;
+    --turquesa: #20d5d1;
+    --turquesa-escuro: #00a9c4;
+
+    --fundo: #ffffc8;
+    --branco: #ffffff;
+    --texto: #24344a;
+    --borda: #d9e8ed;
+
+    --sombra: 0 8px 24px rgba(18, 51, 106, 0.1);
+}
+
+/* Configuração geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo da página */
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+/* Cartão principal do Login */
+.login {
+    width: 90%;
+    max-width: 560px;
+    margin: 38px auto;
+    padding: 35px 30px;
+
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+}
+
+/* Título Entrar */
+.login h1 {
+    color: var(--azul-marinho);
+    font-size: 38px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Texto de apresentação */
+.login p {
+    color: #52657a;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Formulário */
+.login form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* E-mail e senha */
+.login label {
+    color: var(--azul-marinho);
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+/* Campos de preenchimento */
+.login input {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-family: inherit;
+
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 7px;
+}
+
+/* Destaque ao clicar nos campos */
+.login input:focus {
+    border-color: var(--azul);
+    outline: none;
+}
+
+/* Botão Entrar */
+.login button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+
+    background-color: var(--turquesa);
+    color: var(--azul-marinho);
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efeito do botão */
+.login button:hover {
+    background-color: var(--azul);
+    color: var(--branco);
+}
+
+/* Links do Login */
+.login a {
+    color: var(--azul);
+    text-decoration: underline;
+}
+
+/* Texto de cadastro */
+.login p a {
+    color: var(--azul);
+}
+
+/* Link Voltar para Home */
+.login a[href="index.html"] {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Tela de celular */
+@media (max-width: 600px) {
+
+    .login {
+        width: 92%;
+        padding: 25px 20px;
+        margin: 25px auto;
+    }
+
+    .login h1 {
+        font-size: 32px;
+    }
+
+    .login p {
+        font-size: 17px;
+    }
+
+    .login label {
+        font-size: 16px;
+    }
+
+    .login input {
+        font-size: 16px;
+    }
+}
+
+.logo-login {
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: 0 auto 18px;
+}
+
+/* Fundo amarelo mantido */
+body {
+    background-color: #ffffc8;
+}
+
+/* Cabeçalho azul-marinho */
+.cabecalho {
+    background-color: #12336a;
+    border-bottom: 4px solid #f0df7d;
+}
+
+/* Nome da loja e links brancos */
+.cabecalho .logo,
+.cabecalho nav a {
+    color: #ffffff;
+}
+
+/* Título do formulário */
+.login h1 {
+    color: #12336a;
+}
+
