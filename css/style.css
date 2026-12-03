@@ -165,8 +165,6 @@ header {
     cursor: pointer;
 }
 
-cursor: pointer;
-
 .product-card:hover {
     background: #e8f4f8;
     transform: translateY(-4px);
