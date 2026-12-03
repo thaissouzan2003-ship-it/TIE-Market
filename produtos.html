@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - TIE Market</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <div class="logo-area">
+
+            <img
+                src="img/tie-market-logo-com-slogan.png"
+                alt="Logo do supermercado TIE Market"
+                class="logo">
+
+            <div class="logo-texto">
+                <h1>TIE Market</h1>
+
+                <p class="slogan">
+                    Conectando você ao que há de melhor.
+                </p>
+            </div>
+
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="categorias.html">Categorias</a></li>
+            <li><a href="promocoes.html">Promoções</a></li>
+            <li>
+                <a href="carrinho.html">
+                    🛒 Carrinho
+                    <span id="contador-carrinho">
+                        (0)
+                    </span>
+                </a>
+            </li>
+        </ul>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <h1>Produtos do TIE Market</h1>
+
+        <p>
+            Conheça os produtos mais procurados pelos nossos clientes.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Produtos em Destaque
+        </h2>
+
+        <div class="search-box">
+            <input
+                  type="text"
+                  id="pesquisaProduto"
+                  placeholder="🔍 Buscar produtos..."
+    >
+        </div>
+
+            <div class="product-grid">
+
+            <!-- ARROZ -->
+            <div class="product-card" data-categoria="alimentos">
+
+                <img
+                    src="img/alimentos/arroz 5k.jpg"
+                    alt="Arroz">
+
+                <div class="product-info">
+
+                    <h3>Arroz 5kg</h3>
+
+                    <p class="product-price">
+                        R$ 29,90
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Arroz 5kg"
+                        data-preco="29.90">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- FEIJÃO -->
+            <div class="product-card" data-categoria="alimentos">
+
+                <img
+                    src="img/alimentos/feijão carioca.jpg"
+                    alt="Feijão Carioca">
+
+                <div class="product-info">
+
+                    <h3>Feijão Carioca 1kg</h3>
+
+                    <p class="product-price">
+                        R$ 8,99
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Feijão Carioca 1kg"
+                        data-preco="8.99">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- CAFÉ -->
+            <div class="product-card" data-categoria="alimentos">
+
+                <img
+                    src="img/alimentos/cafe.jpg"
+                    alt="Café">
+
+                <div class="product-info">
+
+                    <h3>Café Torrado 500g</h3>
+
+                    <p class="product-price">
+                        R$ 15,90
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Café Torrado 500g"
+                        data-preco="15.90">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- MACARRÃO -->
+            <div class="product-card" data-categoria="alimentos">
+
+                <img
+                    src="img/alimentos/macarrao.jpg"
+                    alt="Macarrão">
+
+                <div class="product-info">
+
+                    <h3>Macarrão Espaguete 500g</h3>
+
+                    <p class="product-price">
+                        R$ 5,49
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Macarrão Espaguete 500g"
+                        data-preco="5.49">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- AÇÚCAR -->
+            <div class="product-card" data-categoria="alimentos">
+
+                <img
+                    src="img/alimentos/acucar.jpg"
+                    alt="Açúcar">
+
+                <div class="product-info">
+
+                    <h3>Açúcar Refinado 1kg</h3>
+
+                    <p class="product-price">
+                        R$ 5,99
+                    </p>
+
+                    <button class="button button-primary adicionar-carrinho"
+                            data-nome="Açúcar Refinado 1kg"
+                            data-preco="5.99">
+                            Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- COCA COLA -->
+            <div class="product-card" data-categoria="bebidas">
+
+                <img
+                    src="img/bebidas/coca cola 2l.jpg"
+                    alt="Coca Cola">
+
+                <div class="product-info">
+
+                    <h3>Coca-Cola 2L</h3>
+
+                    <p class="product-price">  R$ 10,99 </p>
+
+                  <button
+                    class="button button-primary adicionar-carrinho"
+                    data-nome="Coca-Cola 2L"
+                    data-preco="10.99">
+                    Adicionar ao Carrinho
+                  </button>
+
+                </div>
+
+            </div>
+
+            <!-- SUCO -->
+            <div class="product-card" data-categoria="bebidas">
+
+                <img
+                    src="img/bebidas/suco de laranja.jpg"
+                    alt="Suco de Laranja">
+
+                <div class="product-info">
+
+                    <h3>Suco de Laranja 1L</h3>
+
+                    <p class="product-price">
+                        R$ 7,99
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Suco de Laranja 1L"
+                        data-preco="7.99">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- ÁGUA -->
+            <div class="product-card" data-categoria="bebidas">
+
+                <img
+                    src="img/bebidas/agua.jpg"
+                    alt="Água">
+
+                <div class="product-info">
+
+                    <h3>Água Mineral 500ml</h3>
+
+                    <p class="product-price">
+                        R$ 2,50
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Água Mineral 500ml"
+                        data-preco="2.50">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+                        <!-- RED BULL -->
+            <div class="product-card" data-categoria="bebidas">
+
+                <img
+                    src="img/bebidas/red bul.jpg"
+                    alt="Red Bull">
+
+                <div class="product-info">
+
+                    <h3>Red Bull</h3>
+
+                    <p class="product-price">
+                        R$ 9,99
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Red Bull"
+                        data-preco="9.99">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- CHÁ MATE -->
+            <div class="product-card" data-categoria="bebidas">
+
+                <img
+                    src="img/bebidas/cha mate 1,5l.jpg"
+                    alt="Chá Mate">
+
+                <div class="product-info">
+
+                    <h3>Chá Mate 1,5L</h3>
+
+                    <p class="product-price">
+                        R$ 6,99
+                    </p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Chá Mate 1,5L"
+                        data-preco="6.99">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- LEITE -->
+            <div class="product-card" data-categoria="frios">
+
+                <img src="img/frios/leite.jpg" alt="Leite">
+
+                <div class="product-info">
+                    <h3>Leite Integral 1L</h3>
+                    <p class="product-price">R$ 5,99</p>
+                    
+                    <button  class="button button-primary adicionar-carrinho"
+                             data-nome="Leite Integral 1L"
+                             data-preco="5.99">
+                             Adicionar ao Carrinho
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- MUSSARELA -->
+            <div class="product-card" data-categoria="frios">
+
+                <img src="img/frios/mussarela.jpg" alt="Mussarela">
+
+                <div class="product-info">
+                    <h3>Queijo Mussarela 500g</h3>
+                    <p class="product-price">R$ 22,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Queijo Mussarela 500g"
+                        data-preco="22.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- PRESUNTO -->
+            <div class="product-card" data-categoria="frios">
+
+                <img src="img/frios/presunto.jpg" alt="Presunto">
+
+                <div class="product-info">
+                    <h3>Presunto 500g</h3>
+                    <p class="product-price">R$ 18,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Presunto 500g"
+                        data-preco="18.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- IOGURTE -->
+            <div class="product-card" data-categoria="frios">
+
+                <img src="img/frios/iogurte.jpg" alt="Iogurte">
+
+                <div class="product-info">
+                    <h3>Iogurte Natural</h3>
+                    <p class="product-price">R$ 4,99</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Iogurte Natural"
+                        data-preco="4.99">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- MANTEIGA -->
+            <div class="product-card" data-categoria="frios">
+
+                <img src="img/frios/manteiga.jpg" alt="Manteiga">
+
+                <div class="product-info">
+                    <h3>Manteiga 200g</h3>
+                    <p class="product-price">R$ 11,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Manteiga 200g"
+                        data-preco="11.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- SHAMPOO -->
+            <div class="product-card" data-categoria="higiene">
+                <img src="img/higiene/shampoo.jpg" alt="Shampoo">
+                <div class="product-info">
+                    <h3>Shampoo</h3>
+                    <p class="product-price">R$ 14,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Shampoo Anticaspa"
+                        data-preco="14.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+
+            <!-- CONDICIONADOR -->
+            <div class="product-card" data-categoria="higiene">
+                <img src="img/higiene/condicionador.jpg" alt="Condicionador">
+                <div class="product-info">
+                    <h3>Condicionador</h3>
+                    <p class="product-price">R$ 14,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Condicionador Hidratante"
+                        data-preco="14.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+
+            <!-- CREME DENTAL -->
+            <div class="product-card" data-categoria="higiene">
+                <img src="img/higiene/creme dental.jpg" alt="Creme Dental">
+                <div class="product-info">
+                    <h3>Creme Dental</h3>
+                    <p class="product-price">R$ 6,99</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Creme Dental"
+                        data-preco="6.99">
+                        Adicionar ao Carrinho
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- SABONETE -->
+            <div class="product-card" data-categoria="higiene">
+                <img src="img/higiene/sabonete.jpg" alt="Sabonete">
+                <div class="product-info">
+                    <h3>Sabonete</h3>
+                    <p class="product-price">R$ 2,99</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Sabonete Neutro"
+                        data-preco="2.99">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+
+            <!-- DESODORANTE -->
+            <div class="product-card" data-categoria="higiene">
+                <img src="img/higiene/desodorante.jpg" alt="Desodorante">
+                <div class="product-info">
+                    <h3>Desodorante</h3>
+                    <p class="product-price">R$ 12,90</p>
+
+                    <button
+                        class="button button-primary adicionar-carrinho"
+                        data-nome="Desodorante Aerosol"
+                        data-preco="12.90">
+                        Adicionar ao Carrinho
+                    </button>
+                </div>
+            </div>
+
+            <!-- DETERGENTE -->
+        <div class="product-card" data-categoria="limpeza">
+
+    <img src="img/limpeza/detergente.jpg" alt="Detergente">
+
+    <div class="product-info">
+        <h3>Detergente Líquido</h3>
+        <p class="product-price">R$ 3,99</p>
+
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Detergente Líquido"
+            data-preco="3.99">
+            Adicionar ao Carrinho
+        </button>
+    </div>
+
+        </div>
+
+            <!-- SABÃO EM PÓ -->
+         <div class="product-card" data-categoria="limpeza">
+
+        <img src="img/limpeza/sabao em po.jpg" alt="Sabão em Pó">
+
+        <div class="product-info">
+        <h3>Sabão em Pó 1kg</h3>
+        <p class="product-price">R$ 12,99</p>
+
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Sabão em Pó 1kg"
+            data-preco="12.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+            <!-- AMACIANTE -->
+        <div class="product-card" data-categoria="limpeza">
+
+        <img src="img/limpeza/amaciante.jpg" alt="Amaciante">
+
+        <div class="product-info">
+        <h3>Amaciante 2L</h3>
+        <p class="product-price">R$ 14,99</p>
+
+       <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Amaciante 2L"
+            data-preco="14.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+        <!-- ÁGUA SANITÁRIA -->
+        <div class="product-card" data-categoria="limpeza">
+
+            <img src="img/limpeza/agua sanitaria.jpg" alt="Água Sanitária">
+
+        <div class="product-info">
+        <h3>Água Sanitária 1L</h3>
+        <p class="product-price">R$ 4,99</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Água Sanitária 1L"
+            data-preco="4.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+        <!-- DESINFETANTE -->
+        <div class="product-card" data-categoria="limpeza">
+
+     <img src="img/limpeza/desinfetante.jpg" alt="Desinfetante">
+
+        <div class="product-info">
+        <h3>Desinfetante Lavanda</h3>
+        <p class="product-price">R$ 6,99</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Desinfetante Lavanda"
+            data-preco="6.99">
+            Adicionar ao Carrinho
+        </button>
+         </div>
+
+        </div>
+
+        <!-- BANANA -->
+        <div class="product-card" data-categoria="hortifruti">
+
+        <img src="img/hortifruti/banana.jpg" alt="Banana">
+
+        <div class="product-info">
+        <h3>Banana Prata</h3>
+        <p class="product-price">R$ 5,99/kg</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Banana Prata"
+            data-preco="5.99">
+            Adicionar ao Carrinho
+        </button>
+            </div>
+
+        </div>
+
+<!-- MAÇÃ -->
+        <div class="product-card" data-categoria="hortifruti">
+
+        <img src="img/hortifruti/maça.jpg" alt="Maçã">
+
+        <div class="product-info">
+        <h3>Maçã</h3>
+        <p class="product-price">R$ 8,99/kg</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Maçã"
+            data-preco="8.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+            <!-- TOMATE -->
+        <div class="product-card" data-categoria="hortifruti">
+
+        <img src="img/hortifruti/tomate.jpg" alt="Tomate">
+
+        <div class="product-info">
+        <h3>Tomate</h3>
+        <p class="product-price">R$ 7,99/kg</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Tomate"
+            data-preco="7.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+            <!-- ALFACE -->
+        <div class="product-card" data-categoria="hortifruti">
+
+        <img src="img/hortifruti/alface.jpg" alt="Alface">
+
+        <div class="product-info">
+        <h3>Alface Crespa</h3>
+        <p class="product-price">R$ 3,99</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Alface Crespa"
+            data-preco="3.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+            <!-- BATATA -->
+        <div class="product-card" data-categoria="hortifruti">
+
+        <img src="img/hortifruti/batata.jpg" alt="Batata">
+
+        <div class="product-info">
+        <h3>Batata Inglesa</h3>
+        <p class="product-price">R$ 6,99/kg</p>
+        <button
+            class="button button-primary adicionar-carrinho"
+            data-nome="Batata Inglesa"
+            data-preco="6.99">
+            Adicionar ao Carrinho
+        </button>
+        </div>
+
+        </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            © 2026 TIE Market - Conectando você ao que há de melhor.
+        </p>
+
+    </div>
+
+</footer>
+
+<div id="toast"></div>
+
+<script src="js/produtos.js"></script>
+<script src="js/carrinho.js"></script>
+<script src="js/contador-carrinho.js"></script>
+
+</body>
+</html>
