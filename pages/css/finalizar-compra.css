@@ -1,0 +1,68 @@
+.compra-card{
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 30px;
+    margin: -30px auto 40px;
+    max-width: 800px;
+    box-shadow: var(--sombra);
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.resumo{
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid var(--borda);
+}
+
+.resumo p{
+    margin-bottom: 10px;
+}
+
+hr{
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid var(--borda);
+}
+
+.button-primary{
+    display: block;
+    margin: 20px auto 0;
+}
+
+
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.section-title{
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.resumo h3{
+    color: var(--turquesa-escuro);
+    font-size: 1.4rem;
+    margin-top: 15px;
+}
+
+
+.resumo h3{
+    color: var(--turquesa-escuro);
+    font-size: 1.4rem;
+    margin-top: 15px;
+}
+
+
+

@@ -1,0 +1,61 @@
+.tabela-area{
+    margin-top: 20px;
+}
+
+.tabela-area h2{
+    margin-bottom: 20px;
+    color: var(--azul-marinho);
+}
+
+table{
+    width: 100%;
+    background: var(--branco);
+    border-collapse: collapse;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+th{
+    background: var(--azul-marinho);
+    color: var(--branco);
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid var(--borda);
+}
+
+tr:hover{
+    background-color: #f4fbfb;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+}
+
+.product-card{
+    background:var(--branco);
+    border:1px solid var(--borda);
+    border-radius:18px;
+    box-shadow:var(--sombra);
+}
+
+.product-info{
+    padding:18px;
+}
+
+.product-price{
+    color:var(--turquesa-escuro);
+    font-size:1.25rem;
+    font-weight:bold;
+}
+
+.product-card{
+    text-align: center;
+}
+

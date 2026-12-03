@@ -1,0 +1,35 @@
+.perfil {
+    max-width: 700px;
+    margin: 40px auto;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: var(--sombra);
+}
+
+.perfil h2 {
+    color: var(--azul-marinho);
+    margin-bottom: 25px;
+}
+
+.info p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.info strong{
+    color: var(--azul-marinho);
+}
+
+.perfil:hover{
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
