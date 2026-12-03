@@ -1,0 +1,459 @@
+
+/* Cores utilizadas no TIE Market */
+:root {
+    --azul-marinho: #12336a;
+    --azul: #287de0;
+    --turquesa: #20d5d1;
+    --turquesa-escuro: #00a9c4;
+
+    --fundo: #ffffc8;
+    --branco: #ffffff;
+    --texto: #24344a;
+    --borda: #d9e8ed;
+
+    --sombra: 0 8px 24px rgba(18, 51, 106, 0.1);
+}
+
+
+/* Remove as margens e espaços padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Configuração geral da página */
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+.cabecalho {
+    background-color: var(--fundo);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 3px solid var(--turquesa);
+}
+
+/* Nome da loja */
+.logo {
+    color: var(--azul-marinho);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+/* Logo e nome da loja */
+.identidade {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.identidade img {
+    width: 75px;
+    height: auto;
+}
+
+/* Menu de navegação */
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+.cabecalho nav {
+    align-items: center;
+}
+
+nav a {
+    color: var(--azul-marinho);
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: color 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+nav a:hover {
+    color: var(--turquesa);
+}
+
+
+
+   /* BANNER PRINCIPAL */
+
+.banner {
+    background: linear-gradient(
+        110deg,
+        var(--azul-marinho),
+        var(--azul),
+        var(--turquesa)
+    );
+
+    min-height: 410px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 6%;
+}
+
+
+/* Área do texto do banner */
+.banner-conteudo {
+    max-width: 650px;
+}
+
+/* Título do banner */
+.banner h2 {
+    color: var(--branco);
+
+    font-size: 48px;
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+
+/* Texto do banner */
+.banner p {
+    color: var(--branco);
+
+    font-size: 17px;
+    line-height: 1.7;
+
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+
+/* Botão do banner */
+.banner button {
+    background-color: var(--turquesa);
+    color: var(--azul-marinho);
+
+    border: none;
+    border-radius: 30px;
+
+    padding: 14px 25px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+/* Efeito do botão */
+.banner button:hover {
+    background-color: var(--branco);
+    transform: translateY(-2px);
+}
+
+  /* PRODUTOS EM DESTAQUE */
+
+.produtos {
+    padding: 60px 6%;
+}
+
+
+/* Título da seção */
+.produtos h2 {
+    color: var(--azul-marinho);
+
+    font-size: 32px;
+
+    margin-bottom: 35px;
+}
+
+
+/* Organização dos cards */
+.lista-produtos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 30px;
+}
+
+
+/* Card de cada produto */
+.produto {
+    background-color: var(--branco);
+
+    width: 280px;
+    min-height: 350px;
+
+    padding: 25px;
+
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse no card */
+.produto:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(23, 57, 111, 0.10);
+}
+
+/* Imagens dos produtos */
+.produto img {
+    width: 100%;
+    height: 190px;
+
+    object-fit: contain;
+
+    margin-bottom: 20px;
+}
+
+/* Nome dos produtos */
+.produto h3 {
+    color: var(--azul-marinho);
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+}
+
+/* Preço normal */
+.produto .preco,
+.produto .preco-antigo {
+    color: var(--azul);
+
+    font-size: 17px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+/* Preço promocional */
+.produto .preco-promocao {
+    color: var(--turquesa);
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+ 
+  /*  SOBRE A EMPRESA */
+
+.empresa {
+    padding: 50px 6%;
+
+    text-align: center;
+}
+
+
+/* Título da empresa */
+.empresa h2 {
+    color: var(--azul-marinho);
+
+    font-size: 30px;
+
+    margin-bottom: 20px;
+}
+
+/* Textos da empresa */
+.empresa p {
+    color: var(--texto);
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    max-width: 700px;
+
+    margin: 12px auto;
+}
+
+
+  /*  RODAPÉ */
+
+footer {
+    background-color: var(--azul-marinho);
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 25px 20px;
+}
+
+/* Textos do rodapé */
+footer p {
+    color: var(--branco);
+
+    font-size: 14px;
+
+    margin: 8px auto;
+}
+
+
+/* =========================
+   LOGIN E CADASTRO
+========================= */
+
+.login,
+.cadastro {
+    width: 90%;
+    max-width: 450px;
+
+    margin: 45px auto;
+    padding: 30px 25px;
+
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+}
+
+
+/* Títulos de Login e Cadastro */
+.login h1,
+.cadastro h1 {
+    color: var(--azul-marinho);
+
+    text-align: center;
+
+    margin-bottom: 20px;
+}
+
+
+/* Organização dos formulários */
+.login form,
+.cadastro form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Textos dos campos */
+.login label,
+.cadastro label {
+    color: var(--azul-marinho);
+
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+
+/* Campos de preenchimento */
+.login input,
+.cadastro input,
+.cadastro select {
+    padding: 12px;
+
+    border: 1px solid var(--borda);
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+/* Botões dos formulários */
+.login button,
+.cadastro button {
+    background-color: var(--turquesa);
+    color: var(--azul-marinho);
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 12px;
+
+    margin-top: 24px;
+
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* Textos das páginas */
+.login p,
+.cadastro p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+   Ajustes para celular
+========================= */
+
+@media (max-width: 768px) {
+
+    /* Cabeçalho em telas menores */
+    .cabecalho {
+        flex-direction: column;
+        gap: 18px;
+
+        padding: 20px;
+    }
+
+    /* Menu no celular */
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* Banner no celular */
+    .banner {
+        min-height: 350px;
+
+        padding: 45px 7%;
+    }
+
+    .banner h2 {
+        font-size: 34px;
+    }
+
+    .banner p {
+        font-size: 15px;
+    }
+
+    /* Título dos produtos */
+    .produtos h2 {
+        font-size: 27px;
+        text-align: center;
+    }
+
+    /* Cards no celular */
+    .produto {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Formulários no celular */
+    .login,
+    .cadastro {
+        padding: 22px 18px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
