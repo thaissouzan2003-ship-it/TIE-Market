@@ -3,7 +3,7 @@
     --azul: #287de0;
     --turquesa: #20d5d1;
     --turquesa-escuro: #00a9c4;
-    --fundo: rgb(259, 255, 200);
+    --fundo: rgb(228, 220, 151);
     --branco: #ffffff;
     --texto: #24344a;
     --borda: #d9e8ed;
@@ -39,7 +39,7 @@ a:hover {
 /* HEADER */
 
 header {
-    background: rgb(239, 227, 125);
+    background: rgb(228, 220, 151);
     border-bottom: 3px solid var(--turquesa);
     box-shadow: 0 3px 14px rgba(18, 51, 106, 0.06);
 }

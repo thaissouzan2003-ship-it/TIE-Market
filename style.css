@@ -6,7 +6,7 @@
     --turquesa: #20d5d1;
     --turquesa-escuro: #00a9c4;
 
-    --fundo: #ffffc8;
+    --fundo: rgb(228, 220, 151);
     --branco: #ffffff;
     --texto: #24344a;
     --borda: #d9e8ed;
@@ -25,37 +25,47 @@
 
 /* Configuração geral da página */
 body {
-    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: var(--fundo);
     color: var(--texto);
 }
 
-.cabecalho {
-    background-color: var(--fundo);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 40px;
+.cabecalho{
+    background: rgb(228, 220, 151);
     border-bottom: 3px solid var(--turquesa);
+    box-shadow: 0 3px 14px rgba(18, 51, 106, 0.06);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
 }
 
 /* Nome da loja */
 .logo {
-    color: var(--azul-marinho);
-    font-size: 30px;
-    font-weight: 700;
+    margin:0;
+    color:var(--azul-marinho);
+    font-size:2.3rem;
+    font-weight:800;
+}
+
+.logo-texto{
+    display:flex;
+    flex-direction:column;
 }
 
 /* Logo e nome da loja */
 .identidade {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 25px;
 }
 
 .identidade img {
-    width: 75px;
+    width: 180px;
     height: auto;
+    object-fit: contain;
 }
 
 /* Menu de navegação */
@@ -73,9 +83,9 @@ nav a {
     text-decoration: none;
 
     font-size: 16px;
-    font-weight: 600;
+    font-weight: bold;
 
-    transition: color 0.3s;
+    transition: 0.3s;
 }
 
 /* Efeito ao passar o mouse */
@@ -166,10 +176,8 @@ nav a:hover {
 /* Título da seção */
 .produtos h2 {
     color: var(--azul-marinho);
-
-    font-size: 32px;
-
-    margin-bottom: 35px;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    margin-bottom: 24px;
 }
 
 
@@ -184,35 +192,38 @@ nav a:hover {
 
 
 /* Card de cada produto */
-.produto {
-    background-color: var(--branco);
+.produto{
+    overflow:hidden;
+    background:#f1f8fb;
+    border:1px solid #cfe1e8;
+    border-radius:18px;
+    box-shadow:var(--sombra);
 
-    width: 280px;
-    min-height: 350px;
+    width:280px;
+    min-height:350px;
+    padding:25px;
 
-    padding: 25px;
-
-    border: 1px solid var(--borda);
-    border-radius: 12px;
-
-    text-align: center;
-
-    transition: 0.3s;
+    text-align:center;
+    transition:.3s;
 }
 
 /* Efeito ao passar o mouse no card */
-.produto:hover {
-    transform: translateY(-5px);
-
-    box-shadow: 0 8px 20px rgba(23, 57, 111, 0.10);
+.produto:hover{
+    background:#e8f4f8;
+    transform:translateY(-4px);
+    border-color:var(--turquesa);
+    box-shadow:0 14px 30px rgba(18, 51, 106, 0.15);
 }
 
 /* Imagens dos produtos */
 .produto img {
     width: 100%;
-    height: 190px;
+    height: 220px;
 
     object-fit: contain;
+
+    background: #ffffff;
+    padding: 10px;
 
     margin-bottom: 20px;
 }
@@ -308,13 +319,15 @@ footer p {
     width: 90%;
     max-width: 450px;
 
-    margin: 45px auto;
-    padding: 30px 25px;
+    margin: 50px auto;
+    padding: 30px;
 
-    background-color: var(--branco);
+    background: #fff;
 
-    border: 1px solid var(--borda);
-    border-radius: 10px;
+    border: 1px solid #cfe1e8;
+    border-radius: 18px;
+
+    box-shadow: var(--sombra);
 }
 
 
@@ -351,30 +364,53 @@ footer p {
 .login input,
 .cadastro input,
 .cadastro select {
-    padding: 12px;
+    width: 100%;
+    padding: 12px 14px;
 
     border: 1px solid var(--borda);
-    border-radius: 5px;
+    border-radius: 10px;
+
+    background: var(--branco);
+    color: var(--texto);
 
     font-size: 15px;
 }
+
+.login input:focus,
+.cadastro input:focus,
+.cadastro select:focus {
+    outline: 3px solid rgba(32, 213, 209, 0.3);
+    border-color: var(--turquesa-escuro);
+}
+
 
 
 /* Botões dos formulários */
 .login button,
 .cadastro button {
-    background-color: var(--turquesa);
-    color: var(--azul-marinho);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+    padding: 12px 22px;
 
     border: none;
-    border-radius: 25px;
+    border-radius: 999px;
 
-    padding: 12px;
+    background: var(--turquesa);
+    color: var(--azul-marinho);
 
-    margin-top: 24px;
-
-    font-weight: 600;
+    font-weight: bold;
     cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login button:hover,
+.cadastro button:hover {
+    background: #54e5df;
+    transform: translateY(-2px);
 }
 
 
@@ -446,14 +482,6 @@ footer p {
     }
 
 }
-
-
-
-
-
-
-
-
 
 
 
