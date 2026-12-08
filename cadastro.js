@@ -16,19 +16,19 @@ formulario.addEventListener("submit", function(event) {
         nome === "" || email === "" || telefone === "" ||
         senha === "" || confirmarSenha === ""
     ) {
-        alert("Preencha todos os campos!");
+        mostrarToast("⚠️ Preencha todos os campos!");
         return;
     }
 
     // Verifica o tamanho da senha
     if (senha.length < 6) {
-        alert("A senha deve ter pelo menos 6 caracteres!");
+        mostrarToast("⚠️ A senha deve ter pelo menos 6 caracteres!");
         return;
     }
 
     // Confere se as senhas são iguais
     if (senha !== confirmarSenha) {
-        alert("As senhas não são iguais!");
+        mostrarToast("⚠️ As senhas não são iguais!");
         return;
     }
 
@@ -42,10 +42,17 @@ formulario.addEventListener("submit", function(event) {
 
     localStorage.setItem("usuario", JSON.stringify(usuario));
 
-    alert("Cadastro realizado com sucesso!");
+    const toast = document.getElementById("toast");
 
-    window.location.href = "login.html";
+    toast.textContent =
+        "✅ Cadastro realizado com sucesso! Redirecionando para o login...";
+
+    toast.classList.add("mostrar");
 
     formulario.reset();
+
+    setTimeout(() => {
+        window.location.href = "login.html";
+    }, 2000);
 
 });

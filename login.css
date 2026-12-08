@@ -186,3 +186,29 @@ body {
     color: #12336a;
 }
 
+#toast{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    background:#20d5d1;
+    color:#12336a;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+    font-weight:bold;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+
+    opacity:0;
+    pointer-events:none;
+
+    transition:.3s;
+
+    z-index:9999;
+}
+
+#toast.mostrar{
+    opacity:1;
+}

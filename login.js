@@ -1,3 +1,13 @@
+function mostrarToast(mensagem) {
+    const toast = document.getElementById("toast");
+
+    toast.textContent = mensagem;
+    toast.classList.add("mostrar");
+
+    setTimeout(() => {
+        toast.classList.remove("mostrar");
+    }, 3000);
+}
 
 const formulario = document.getElementById("formLogin");
 
@@ -10,13 +20,13 @@ formulario.addEventListener("submit", function(event) {
 
     // Verifica se os campos foram preenchidos
     if (email === "" || senha === "") {
-        alert("Preencha todos os campos!");
-        return;
+        mostrarToast(" Preencha todos os campos!");
+return;
     }
 
     // Verifica o tamanho da senha
     if (senha.length < 6) {
-        alert("A senha deve ter pelo menos 6 caracteres!");
+        mostrarToast(" A senha deve ter pelo menos 6 caracteres!");
         return;
     }
 
@@ -26,7 +36,7 @@ formulario.addEventListener("submit", function(event) {
     );
 
     if (usuarioSalvo === null) {
-        alert("Você ainda não possui cadastro!");
+        mostrarToast("Você ainda não possui cadastro!");
         return;
     }
 
@@ -35,10 +45,13 @@ formulario.addEventListener("submit", function(event) {
         email === usuarioSalvo.email &&
         senha === usuarioSalvo.senha
     ) {
-        alert("Login realizado com sucesso!");
-        window.location.href = "index.html";
+        mostrarToast("Login realizado com sucesso!");
+
+setTimeout(() => {
+    window.location.href = "produtos.html";
+}, 2000);
     } else {
-        alert("E-mail ou senha incorretos!");
+        mostrarToast("E-mail ou senha incorretos!");
     }
 
 });

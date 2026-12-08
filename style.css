@@ -237,23 +237,21 @@ nav a:hover {
     margin-bottom: 12px;
 }
 
-/* Preço normal */
+/* Preços padrão */
 .produto .preco,
-.produto .preco-antigo {
+.produto .preco-promocional {
     color: var(--azul);
-
     font-size: 17px;
     font-weight: 600;
-
     margin-bottom: 8px;
 }
 
-/* Preço promocional */
-.produto .preco-promocao {
-    color: var(--turquesa);
-
-    font-size: 17px;
-    font-weight: 700;
+/* Preço antigo riscado */
+.produto .preco-original {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 15px;
+    margin-bottom: 5px;
 }
 
 
