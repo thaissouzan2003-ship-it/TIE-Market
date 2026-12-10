@@ -6,7 +6,7 @@
     --turquesa: #20d5d1;
     --turquesa-escuro: #00a9c4;
 
-    --fundo: rgb(228, 220, 151);
+    --fundo: rgb(247, 211, 55);
     --branco: #ffffff;
     --texto: #24344a;
     --borda: #d9e8ed;
@@ -31,7 +31,7 @@ body {
 }
 
 .cabecalho{
-    background: rgb(228, 220, 151);
+    background: rgb(247, 211, 55);
     border-bottom: 3px solid var(--turquesa);
     box-shadow: 0 3px 14px rgba(18, 51, 106, 0.06);
 
@@ -97,20 +97,95 @@ nav a:hover {
 
    /* BANNER PRINCIPAL */
 
-.banner {
+.banner{
     background: linear-gradient(
-        110deg,
+        135deg,
         var(--azul-marinho),
         var(--azul),
         var(--turquesa)
     );
 
-    min-height: 410px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
 
-    display: flex;
-    align-items: center;
+    padding:60px 6%;
 
-    padding: 60px 6%;
+    min-height:410px; /* altura original */
+}
+
+.banner-conteudo{
+    max-width:650px;
+}
+
+.banner-app{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.app-info{
+    position:absolute;
+
+    right:350px;
+    top:180px;
+
+    width:300px;
+
+    text-align:center;
+}
+
+
+.app-info h3{
+    color:white;
+    font-size:2rem;
+    font-weight:800;
+    margin-bottom:12px;
+}
+
+.app-info p{
+    color:white;
+    font-size:1rem;
+    line-height:1.6;
+}
+
+.badge-app{
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    background:#ffd700;
+    color:#12336a;
+
+    padding:8px 15px;
+
+    border-radius:25px;
+
+    font-size:.85rem;
+    font-weight:bold;
+}
+
+.banner{
+    position:relative;
+    overflow:hidden;
+}
+
+.banner-app{
+    position:absolute;
+
+    right:-40px;
+    bottom:-35px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.banner-app img{
+    width:450px;
+    height:auto;
 }
 
 
@@ -119,12 +194,13 @@ nav a:hover {
     max-width: 650px;
 }
 
-/* Título do banner */
 .banner h2 {
     color: var(--branco);
 
     font-size: 48px;
     line-height: 1.2;
+
+    max-width: 550px;
 
     margin-bottom: 20px;
 }
@@ -426,6 +502,28 @@ footer p {
 ========================= */
 
 @media (max-width: 768px) {
+
+    .banner{
+    flex-direction:column;
+    text-align:center;
+}
+
+.banner-app img{
+    width:100%;
+    max-width:250px;
+    height:auto;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+}
+
+.banner-conteudo{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
 
     /* Cabeçalho em telas menores */
     .cabecalho {

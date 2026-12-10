@@ -47,7 +47,7 @@ header img {
 
 body.cadastro-page {
     margin: 0;
-    background-color: #ffffc8;
+    background-color: rgb(247, 211, 55);
     background-image: none;
     min-height: 100vh;
 }
